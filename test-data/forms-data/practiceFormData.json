@@ -1,0 +1,20 @@
+{
+   "xqaForms" :[
+        {
+        "firstName": "John",
+        "lastName": "Wick",
+        "email": "john.wick@gmail.com",
+        "gender": "Male",
+        "mobile": "9128374650",
+        "hobbies": ["sports", "Music"]
+        },
+        {
+        "firstName": "Rob",
+        "lastName": "Hood",
+        "email": "rob.good@outlook.com",
+        "gender": "Female",
+        "mobile": "9128374650",
+        "hobbies": ["sports", "Music"]
+        }
+   ]
+}
